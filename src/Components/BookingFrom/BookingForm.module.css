@@ -1,0 +1,115 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #d3a33a;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid black;
+
+}
+body{
+  background-color: #0d0d0d;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.group {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.group label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #444;
+}
+
+.group input,
+.group select,
+.group textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+
+.group input:focus,
+.group select:focus,
+.group textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+
+.charcount {
+  font-size: 12px;
+  text-align: right;
+  color: #666;
+}
+
+
+.btn {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #0056b3;
+}
+
+
+.btn:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+
+.scard {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  text-align: center;
+  background: #e6ffe6;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.scard h2 {
+  color: green;
+  margin-bottom: 15px;
+}
+
+.scard p {
+  margin: 5px 0;
+  color: #333;
+}
